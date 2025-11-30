@@ -47,6 +47,8 @@ To start a development server on localhost, run `yarn workspace @app/<project> d
 
 For example, to start the `web` app locally, you would run `yarn workspace @app/web dev`.
 
+If you run multiple apps at once, consider passing the `--port` flag to `yarn dev` so that each workspace listens on a different port and avoids conflicts with other local services.
+
 ## Projects
 
 There are three projects which can be run individually.
